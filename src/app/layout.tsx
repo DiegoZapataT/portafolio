@@ -16,7 +16,7 @@ const bigShoulders = Big_Shoulders({
 
 export const metadata: Metadata = {
   metadataBase: new URL(urlSitio),
-  title: "Diego Zapata Tirapegui | Desarrollador full stack",
+  title: "Diego Zapata Tirapegui | Portafolio fullstack",
   description:
     "Portafolio de Diego Zapata Tirapegui, desarrollador full stack en Temuco, Chile. React, Vue, Next.js, PHP, Laravel y Magento.",
   openGraph: {
