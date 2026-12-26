@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${proyecto.nombre} | Diego Zapata Tirapegui`,
     description: proyecto.descripcion,
+    alternates: { canonical: `/proyectos/${slug}` },
   };
 }
 

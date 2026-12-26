@@ -43,7 +43,7 @@ export default function Portada() {
           </p>
           <p>
             <strong className="text-ambar">Backend:</strong> PHP, Laravel,
-            Magento, NestJS
+            Java, NestJS
           </p>
         </div>
 
