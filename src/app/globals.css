@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-manrope);
+  --font-titulo: var(--font-big-shoulders);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-noche: #0a0e1c;
+  --color-violeta: #1b1433;
+  --color-burdeo: #3a1429;
+  --color-luz: #e9e8f2;
+  --color-ambar: #f0b26b;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-noche);
+  color: var(--color-luz);
+}
+
+/* Lluvia: baja 1200px y se corre 240px, y el dibujo se repite justo ahí */
+@keyframes llueve {
+  from { transform: translate(240px, -1200px); }
+  to { transform: translate(0, 0); }
+}
+.lluvia-lejos { animation: llueve 2.6s linear infinite; }
+.lluvia-cerca { animation: llueve 1.3s linear infinite; }
+
+/* Borde brillante: gira el ángulo del degradado */
+@property --giro {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 200deg;
+}
+@keyframes gira {
+  to { --giro: 560deg; }
+}
+.aro {
+  padding: 4px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from var(--giro),
+    #5a2140, #c2405f 18%, #f0b26b 27%, #fff1dc 31%,
+    #f0b26b 35%, #c2405f 45%, #5a2140 62%, #5a2140
+  );
+  box-shadow: 0 0 56px rgb(240 178 107 / 0.26);
+  animation: gira 9s linear infinite;
+}
+
+/* Respeta a quien pidió menos movimiento en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  .lluvia-lejos, .lluvia-cerca, .aro { animation: none; }
 }
