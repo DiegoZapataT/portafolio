@@ -23,7 +23,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es" className={`${manrope.variable} ${bigShoulders.variable}`}>
+    <html  lang="es"  data-scroll-behavior="smooth"  className={`${manrope.variable} ${bigShoulders.variable}`}>
       <body className="font-sans antialiased">{children}</body>
     </html>
   );

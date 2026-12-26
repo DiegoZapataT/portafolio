@@ -49,3 +49,26 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .lluvia-lejos, .lluvia-cerca, .aro { animation: none; }
 }
+
+/* Desplazamiento suave al usar el menú */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* Ventanas que se encienden y se apagan */
+@keyframes ventana {
+  0%, 52% { opacity: 0; }
+  54%, 98% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes ventana-insomne {
+  0%, 80% { opacity: 0; }
+  82%, 97% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.ventana, .ventana-insomne { opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .ventana { animation: ventana 20s linear infinite; }
+  .ventana-insomne { animation: ventana-insomne 20s linear infinite; }
+}

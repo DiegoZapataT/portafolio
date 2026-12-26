@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Lluvia from "./Lluvia";
+import Luces from "./Luces";
+import Logo from "./Logo";
 
 const enlaces = [
   { texto: "Proyectos", href: "#proyectos" },
@@ -12,13 +14,14 @@ export default function Portada() {
     <section id="inicio" className="relative overflow-hidden pb-[52px]">
       {/* Cerro y edificios de atrás */}
       <div className="absolute inset-x-0 bottom-0 h-[420px] bg-[url(/ciudad-fondo.svg)] bg-bottom bg-repeat-x" />
-
+      <Luces ciudad="fondo" />
       <Lluvia />
 
       <header className="relative z-10 mx-auto flex max-w-[1160px] flex-wrap justify-between gap-x-8 gap-y-2 p-6 leading-[44px]">
-        <a href="#inicio" className="font-bold">
-          Diego Zapata Tirapegui
-        </a>
+      <a href="#inicio" className="flex items-center gap-3 font-bold">
+        <Logo />
+        Diego Zapata Tirapegui
+      </a>
         <nav className="flex gap-x-8">
           {enlaces.map((enlace) => (
             <a key={enlace.href} href={enlace.href} className="hover:text-ambar">
@@ -33,9 +36,14 @@ export default function Portada() {
           <h1 className="mb-6 font-titulo text-[clamp(64px,10vw,132px)] leading-[0.88] font-extrabold uppercase">
             Código para cuando oscurece
           </h1>
-          <p className="max-w-[460px] text-[19px] leading-relaxed text-[#d5d7ea]">
-            Soy Diego, desarrollador full stack en Temuco. Trabajo con React,
-            Vue y PHP.
+          <p className="mb-2">Soy Diego, desarrollador full stack en Temuco.</p>
+          <p>
+            <strong className="text-ambar">Frontend:</strong> React, Vue,
+            Next.js, TypeScript
+          </p>
+          <p>
+            <strong className="text-ambar">Backend:</strong> PHP, Laravel,
+            Magento, NestJS
           </p>
         </div>
 
@@ -54,6 +62,7 @@ export default function Portada() {
 
       {/* Edificios de adelante: tapan la parte de abajo de la foto */}
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[300px] bg-[url(/ciudad-frente.svg)] bg-bottom bg-repeat-x" />
+      <Luces ciudad="frente" />
     </section>
   );
 }
