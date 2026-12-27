@@ -21,11 +21,15 @@ export default function SobreMi() {
             Soy ingeniero civil informático, titulado de la Universidad
             Católica de Temuco. En NTT DATA soy consultor y desarrollador full
             stack: desarrollo y doy soporte a tiendas Magento con Vue,
-            JavaScript y PHP.
+            JavaScript y PHP. A su vez de trabajar en el backend de la plataforma para el consumo de endpoints y APIs.
           </p>
           <p>
             Antes trabajé en Vinculamos, con React y Laravel, en una plataforma
-            usada por varias universidades.
+            usada por varias universidades para la gestión de proyectos enfocados en las 17 ODS. 
+            Se uso especialmente agentes de Inteligencia artificial para la asignacion de ODS 
+            segun la descripcion de los proyectos a levantar, esto mediante un LLM entrenado con los 17 ODS y sus descripciones.
+            En el enfoque de los estilos se trabajo con Bootstrap para todo el frontend y la responsividad del sitio. Ademas del uso de consumo de APIs para la integracion de servicios externos, 
+            como por ejemplo el uso de APIs de Google para la autenticacion y autorizacion de usuarios.
           </p>
           <p>
             Fuera del código me apasionan el tatuaje y la fotografía, y casi

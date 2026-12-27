@@ -36,7 +36,7 @@ export default function Portada() {
           <h1 className="mb-6 font-titulo text-[clamp(64px,10vw,132px)] leading-[0.88] font-extrabold uppercase">
             Código para cuando oscurece
           </h1>
-          <p className="mb-2">Soy Diego, desarrollador full stack en Temuco.</p>
+          <p className="mb-2">Soy Diego, desarrollador fullstack enfocado en darkmode.</p>
           <p>
             <strong className="text-ambar">Frontend:</strong> React, Vue,
             Next.js, TypeScript
