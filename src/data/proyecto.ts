@@ -16,7 +16,7 @@ export const proyectos: Proyecto[] = [
   {
     slug: "flash",
     nombre: "Flash",
-    estado: "En construcción",
+    estado: "Publicado",
     descripcion:
       "Una plataforma para tatuadores: galería por estilo, formulario para contar tu idea y un panel privado para el artista.",
     problema:
@@ -31,7 +31,7 @@ export const proyectos: Proyecto[] = [
       { nombre: "TypeScript", uso: "Mismo lenguaje en la página y en la API" },
       { nombre: "NestJS", uso: "API, login y permisos" },
       { nombre: "PostgreSQL", uso: "Artistas, trabajos y solicitudes" },
-      { nombre: "Docker", uso: "Levantar todo el proyecto con un comando" },
+      { nombre: "Docker", uso: "Base de datos local con un comando" },
     ],
     imagen: "/proyectos/flash.svg",
     textoImagen: "Lámina de tatuajes con una daga, una vela, un ojo y una luna",
