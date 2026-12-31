@@ -18,13 +18,13 @@ export const proyectos: Proyecto[] = [
     nombre: "Flash",
     estado: "En construcción",
     descripcion:
-      "Una plataforma para tatuadores: galería por estilo, solicitud de hora con foto de referencia y un panel para el artista.",
+      "Una plataforma para tatuadores: galería por estilo, formulario para contar tu idea y un panel privado para el artista.",
     problema:
       "Pedir una hora para tatuarse suele ser una conversación larga por mensajes: referencias, tamaño, zona, fechas. Flash junta todo eso en una sola solicitud, para que el artista decida con la información completa.",
     funciones: [
-      "Galería de trabajos filtrada por estilo",
-      "Solicitud de hora con foto de referencia, tamaño y zona del cuerpo",
-      "Panel privado para aceptar o rechazar solicitudes",
+      "Galería de diseños filtrada por estilo",
+      "Envío de ideas con zona del cuerpo y tamaño",
+      "Panel privado para aceptar, agendar o rechazar con motivo",
     ],
     tecnologias: [
       { nombre: "Next.js", uso: "Galería, solicitud de hora y panel" },
@@ -35,6 +35,8 @@ export const proyectos: Proyecto[] = [
     ],
     imagen: "/proyectos/flash.svg",
     textoImagen: "Lámina de tatuajes con una daga, una vela, un ojo y una luna",
+    github: "https://github.com/DiegoZapataT/flash-tattoo",
+    demo: "https://flash-tattoo-web.vercel.app",
   },
   {
     slug: "penumbra",
